@@ -64,4 +64,19 @@ Video encoding: (1080p) H264, (?) MVC, (?) VP8
 *          .data : 0xc064e000 - 0xc06ad0b0   ( 381 kB)
 *          .bss : 0xc06ad0b0 - 0xc07a13b0   ( 977 kB)
 
+# Photos
+## Cover
 
+![Cover](https://raw.githubusercontent.com/ddrmax/FreeYourLima/master/Photos/20190513_123708.jpg)
+
+## Front Side
+
+![Front Side](https://raw.githubusercontent.com/ddrmax/FreeYourLima/master/Photos/20190513_123730.jpg)
+
+## Back side
+
+![Back side](https://raw.githubusercontent.com/ddrmax/FreeYourLima/master/Photos/20190513_123742.jpg)
+
+## Back Side (with Shield)
+
+![Back Side With Shield](https://raw.githubusercontent.com/ddrmax/FreeYourLima/master/Photos/20190513_123836v2.jpg)
