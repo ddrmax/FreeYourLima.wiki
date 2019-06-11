@@ -1,4 +1,4 @@
-More information coming soon (Photos)
+More information coming soon
 
 # Hardware side
 
