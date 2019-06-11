@@ -48,4 +48,8 @@ When done you can reboot your device and login to ssh and launch htop to see the
 keep it connected at least half an hour to check that the is not stuck in a possible restart loop 
 
 
+***
+# Photos
+![](https://github.com/ddrmax/FreeYourLima/blob/master/Photos/2019-05-14%20(2).png?raw=true)
+
  
